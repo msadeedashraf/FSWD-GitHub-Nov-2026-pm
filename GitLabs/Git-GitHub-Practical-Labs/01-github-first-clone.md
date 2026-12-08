@@ -9,6 +9,7 @@ Your team creates a repository online before development begins. You need a loca
 ## Prerequisites
 
 -   Windows PowerShell, Git, VS Code and a GitHub account.
+-   Intsall git if needed `winget install --id Git.Git -e`
 -   Run `git --version`. Configure your commit identity if needed: `git config --global user.name "Your Name"` and `git config --global user.email "YOUR_EMAIL"`.
 -   Replace `YOUR_USERNAME` with your GitHub username. Use your own practice repositories. Authenticate when prompted; commit identity is not authentication.
 -   Before staging, exclude secrets, `.env`, dependencies and generated files using `.gitignore`. Never publish credentials.
